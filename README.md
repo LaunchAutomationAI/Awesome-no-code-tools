@@ -199,6 +199,7 @@ Originally published as
 * [Webnode](https://www.webnode.fr/) - Easy & Free website maker
 * [Jimdo](https://www.jimdo.com/fr/) - Your website builder
 * [Bookmark](https://www.bookmark.com/) - Create a Website with AI
+* [TryInstantSite](https://tryinstantsite.com/) - Create a reviewed small-business website draft from a business name, town, or existing site before choosing whether to publish
 * [Strikingly](https://www.strikingly.com/) - Make a website in minutes
 * [Tilda](https://tilda.cc/) - Create beautiful websites without any code
 
